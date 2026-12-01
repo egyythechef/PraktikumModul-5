@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int besar(int a, int b){
+int maksimal(int a, int b){
     if (a > b) {
         return a;
     } else {
@@ -8,7 +8,7 @@ int besar(int a, int b){
     }
 }
 
-int kecil(int a, int b){
+int minimal(int a, int b){
     if (a < b) {
         return a;
     } else {
@@ -26,8 +26,8 @@ int main(){
     while(batas < bilangan){
         int nilai;
         scanf("%d", &nilai);
-        maks = besar(maks, nilai);
-        minim = kecil(minim, nilai);
+        maks = maksimal(maks, nilai);
+        minim = minimal(minim, nilai);
         batas++;
     }
     printf("%d %d", maks, minim);

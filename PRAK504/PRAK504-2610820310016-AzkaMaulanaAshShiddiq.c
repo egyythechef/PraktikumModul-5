@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int balik(int n) {
+int reverse(int n) {
     int rev = 0;
     while (n > 0) {
         rev = rev * 10 + (n % 10);
@@ -13,12 +13,12 @@ int main() {
     int a, b;
     scanf("%d %d", &a, &b);
     
-    a = balik(a);
-    b = balik(b);
+    a = reverse(a);
+    b = reverse(b);
     
     int c = a + b;
     
-    printf("%d", balik(c));
+    printf("%d", reverse(c));
     
     return 0;
 }
